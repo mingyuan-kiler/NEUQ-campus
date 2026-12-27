@@ -1,0 +1,39 @@
+# Gradle / build output
+.gradle/
+/build/
+/app/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local SDK configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing files and secrets
+keystore/
+*.jks
+*.keystore
+keystore.properties
+
+# Built binary artifacts
+*.apk
+*.ap_
+*.aab
+*.idsig
+*.dex
+*.class
+
+# Local debug data and dependencies
+.dev/
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
