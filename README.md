@@ -10,9 +10,18 @@
   <img alt="version" src="https://img.shields.io/badge/version-1.0.1-2f6f4e?style=flat-square">
   <img alt="Android" src="https://img.shields.io/badge/Android-6.0%2B-3ddc84?style=flat-square">
   <img alt="Gradle" src="https://img.shields.io/badge/Gradle-8.7-02303a?style=flat-square">
+  <a href="https://github.com/mamingyuan99-sketch/NEUQ-campus/releases/latest">
+    <img alt="Download APK" src="https://img.shields.io/badge/Download-APK-2f6f4e?style=flat-square">
+  </a>
 </p>
 
 > 非官方个人项目，与东北大学秦皇岛分校及各校内业务系统的官方无关。
+
+## 下载安装
+
+前往 [GitHub Releases](https://github.com/mamingyuan99-sketch/NEUQ-campus/releases/latest) 下载最新的 Android 安装包。当前正式版为 **v1.0.1**。
+
+安装时如系统提示“未知来源”，请允许浏览器安装应用。应用最低支持 Android 6.0。
 
 ## 简介
 
