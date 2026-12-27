@@ -7,7 +7,7 @@
 <p align="center">东北大学秦皇岛分校校园助手 · Android WebView App</p>
 
 <p align="center">
-  <img alt="version" src="https://img.shields.io/badge/version-0.9.5-2f6f4e?style=flat-square">
+  <img alt="version" src="https://img.shields.io/badge/version-1.0.1-2f6f4e?style=flat-square">
   <img alt="Android" src="https://img.shields.io/badge/Android-6.0%2B-3ddc84?style=flat-square">
   <img alt="Gradle" src="https://img.shields.io/badge/Gradle-8.7-02303a?style=flat-square">
 </p>
@@ -20,7 +20,7 @@
 
 应用使用原生 Android WebView 外壳 + 本地单页 Web 应用实现，直接连接学校相关系统，不经过自建后端。
 
-本仓库对应 **0.9.5** 版本（最终美化版）源码，已按 Android Studio / Gradle 的标准项目结构整理。
+本仓库对应 **1.0.1** 正式版源码（内容基于 0.9.5 最终美化版），已按 Android Studio / Gradle 的标准项目结构整理。
 
 ## 制作说明
 

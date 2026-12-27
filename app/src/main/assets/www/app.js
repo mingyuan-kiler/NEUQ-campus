@@ -6,7 +6,7 @@
  * ========================================================================= */
 
 const EAMS_BASE = 'https://jwxt.neuq.edu.cn/eams';
-const APP_VERSION = '0.9.5';
+const APP_VERSION = '1.0.1';
 const DAY_NAMES = ['一', '二', '三', '四', '五', '六', '日'];
 const BUILDINGS = [
   { id: '1', name: '工学馆' },
